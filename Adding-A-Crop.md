@@ -27,7 +27,7 @@ Example - Catalyst
   }
 ```
 
-
+Full Example
 ```js
 {
   "type": "cloche:cloche",
