@@ -1,6 +1,6 @@
 Recipes are data driven and can be added via datapack or kubejs 
 
-The catalyst is not used in the base mod but some crops from mystical require a catalyst block under the crop to grow, this slot is used for that. If adding a catalyst you must add it to the "cloche:catalyst" tag to allow players to add it. 
+The catalyst is not used in the base mod but some crops from mystical require a catalyst block under the crop to grow, this slot is used for that
 
 Duration - Ticks per craft
 
